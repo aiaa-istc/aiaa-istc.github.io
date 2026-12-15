@@ -1,8 +1,8 @@
 ---
 layout: default_index-main
 bkmrk: bkmrk-home.html
-content2: index_yearly-workshop.md
-content3: index_announcements.md
+content2: index_announcements.md
+content3: index_yearly-workshop.md
 ---
 
 <div class="anchor" id="welcome"></div>
